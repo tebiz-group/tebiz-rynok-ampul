@@ -8,22 +8,36 @@
   "title": "Анализ рынка ампул в России",
   "url": "https://tebiz.ru/mi/rynok-ampul-v-rossii",
   "description": "",
-  "version": "2026.2",
-  "generated_at": "2026-12-30T15:00:06+00:00",
+  "version": "2027.1",
+  "generated_at": "2027-01-02T16:08:48+00:00",
   "market": {
     "growth_tag": "Растущий",
     "import_trend": true,
     "forecast_tag": "Умеренно позитивный прогноз",
     "sector": "",
-    "period": "",
-    "pages": "",
     "updated": "",
-    "price_rub": 109800,
     "hs6": [],
     "okpd2": [],
     "trends": [],
     "patterns": [],
     "sections": [],
-    "signals": []
+    "signals": [],
+    "manufacturers": [
+      "ООО `КЛИН-ФАРМАГЛАС`",
+      "АО `КУРСКМЕДСТЕКЛО`",
+      "ООО `ШОТТ ФП`",
+      "ООО `УРАЛЬСКИЙ СТЕКОЛЬНЫЙ ЗАВОД`"
+    ],
+    "brands": [
+      "SHANDONG LINUO TECHNICAL GLASS",
+      "LUMME",
+      "SCHOTT",
+      "BOROSIL KLASSPACK",
+      "PUYANG LUMENG GLASS PRODUCT",
+      "GERRESHEIMER",
+      "NORELLR SELECT SERIEST",
+      "SM PACK"
+    ],
+    "siblings": []
   }
 }
