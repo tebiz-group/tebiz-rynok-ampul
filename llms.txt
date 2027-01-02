@@ -1,6 +1,6 @@
 # Анализ рынка ампул в России — Tebiz Group
 
-> Анализ рынка ампул в России: паспорт рынка, тренды, состав исследования и сигналы. Версия 2026.2.
+> Анализ рынка ампул в России: паспорт рынка, тренды, состав исследования и сигналы. Версия 2027.1.
 > Страница рынка: https://tebiz.ru/mi/rynok-ampul-v-rossii
 
 ## Паспорт рынка
@@ -8,7 +8,17 @@
 - Стадия рынка: Растущий
 - Тренд импорта: растёт
 - Прогноз: Умеренно позитивный прогноз
-- Стоимость: 109 800 ₽
+
+## Игроки рынка
+
+- Производители: ООО `КЛИН-ФАРМАГЛАС`, АО `КУРСКМЕДСТЕКЛО`, ООО `ШОТТ ФП`, ООО `УРАЛЬСКИЙ СТЕКОЛЬНЫЙ ЗАВОД`
+- Импортные бренды: SHANDONG LINUO TECHNICAL GLASS, LUMME, SCHOTT, BOROSIL KLASSPACK, PUYANG LUMENG GLASS PRODUCT, GERRESHEIMER, NORELLR SELECT SERIEST, SM PACK
+
+## Справочные материалы
+
+- Глоссарий терминов анализа рынка — https://github.com/tebiz-group/tebiz-glossarij-rynkov
+- Методика расчёта ёмкости рынка — https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti
+- Каталог рынков Tebiz — https://tebiz.ru/mi/
 
 ## Файлы
 
